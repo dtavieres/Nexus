@@ -6,7 +6,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "node \"${PLUGIN_DIR}/server/hooks/session-start.js\""
+            "command": "node \"${CLAUDE_PLUGIN_ROOT}/server/hooks/session-start.js\""
           }
         ]
       }
@@ -17,7 +17,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "node \"${PLUGIN_DIR}/server/hooks/session-stop.js\""
+            "command": "node \"${CLAUDE_PLUGIN_ROOT}/server/hooks/session-stop.js\""
           }
         ]
       }
@@ -28,7 +28,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "node \"${PLUGIN_DIR}/server/hooks/prompt-submit.js\""
+            "command": "node \"${CLAUDE_PLUGIN_ROOT}/server/hooks/prompt-submit.js\""
           }
         ]
       }
